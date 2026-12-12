@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://langle.kskt.dev/sitemap.xml
