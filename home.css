@@ -251,16 +251,6 @@ img {
   color: #ffffff;
 }
 
-.btn-d {
-  border: 1.5px solid var(--ink);
-  color: var(--ink);
-}
-
-.btn-d:hover {
-  background: var(--ink);
-  color: #ffffff;
-}
-
 .pill {
   align-self: flex-start;
   display: inline-flex;
@@ -272,14 +262,16 @@ img {
   text-decoration: none;
 }
 
-.pill-d,
-.pill-d:hover {
+.btn-d,
+.pill-d {
   background: var(--ink);
   color: #ffffff;
 }
 
+.btn-d:hover,
 .pill-d:hover {
   background: #2a2f45;
+  color: #ffffff;
 }
 
 /* Hero */
@@ -892,6 +884,8 @@ img {
   /* The language table keeps its columns and scrolls sideways, inside the page's margins
      (its row names stay put at the left edge) */
   .mx-box {
+    /* Holds the cells' .vh texts (absolute) too: outside it they widen the page. */
+    position: relative;
     overflow-x: auto;
   }
 
@@ -1003,18 +997,20 @@ img {
   }
 }
 
+/* The header keeps one line: Languages goes first, then Chrome & iPhone. */
+@media (max-width: 560px) {
+  .top nav > a:nth-child(2) {
+    display: none;
+  }
+}
+
 @media (max-width: 480px) {
   .top nav > a:first-child {
     display: none;
   }
 
-  .btn,
-  .soon {
+  .btn {
     flex: 1 1 100%;
-  }
-
-  .soon .btn {
-    width: 100%;
   }
 }
 
