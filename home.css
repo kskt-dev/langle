@@ -282,31 +282,6 @@ img {
   background: #2a2f45;
 }
 
-/* The App Store links have no href until the app's page exists (site/README.md): until then
-   they look disabled, with "Coming soon" under them */
-a[data-app-store]:not([href]) {
-  pointer-events: none;
-  opacity: 0.4;
-}
-
-.soon {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-}
-
-.dev .soon {
-  align-self: flex-start;
-  align-items: flex-start;
-}
-
-.soon-note {
-  font-size: 14px;
-  font-weight: 600;
-  color: var(--muted);
-}
-
 /* Hero */
 
 .hero {
